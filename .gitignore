@@ -1,0 +1,10 @@
+# ROS2 Build artifacts
+build/
+install/
+log/
+
+# IDEs and OS garbage
+.vscode/
+.idea/
+*.swp
+.DS_Store
